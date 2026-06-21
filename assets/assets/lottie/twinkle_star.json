@@ -1,0 +1,14 @@
+{
+  "sourceUrl": "https://assets7.lottiefiles.com/packages/lf20_0ge4xP.json",
+  "title": "Lottie File Animation",
+  "description": "A JSON formatted file containing animation data for Lottie.",
+  "mainContent": "This JSON file contains Lottie animation data including various shapes, paths, and elements that comprise a complete animation. It defines the appearance, movement, and overall structure of the animation, making it suitable for use in applications that support this format.",
+  "headings": [
+    "Animation Details",
+    "Lottie File Structure",
+    "Shapes and Paths"
+  ],
+  "links": [
+    "https://lottiefiles.com/"
+  ]
+}
