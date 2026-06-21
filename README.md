@@ -8,7 +8,7 @@ A polished, preschool-first vocabulary learning activity built with **Flutter We
 
 ## 🌐 Live Demo
 
-**https://romal20.github.io/sprout-teach-twinkle/**
+**[https://romal20.github.io/sprout-teach-twinkle/](https://romal20.github.io/teach-twinkle/)**
 
 Open in any modern browser. No installation required.
 
