@@ -1,4 +1,4 @@
-# ⭐ Teach Twinkle — Task 2
+# ⭐ Teach Twinkle
 
 > *A tiny star named Twinkle fell from the sky. Help Twinkle learn five words about Earth.*
 
@@ -8,7 +8,7 @@ A polished, preschool-first vocabulary learning activity built with **Flutter We
 
 ## 🌐 Live Demo
 
-**[https://romal20.github.io/sprout-teach-twinkle/](https://romal20.github.io/teach-twinkle/)**
+**[https://romal20.github.io/teach-twinkle/](https://romal20.github.io/teach-twinkle/)**
 
 Open in any modern browser. No installation required.
 
